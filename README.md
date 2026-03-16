@@ -1,3 +1,7 @@
+## Autors
+- Gerard Soldevila (GerardSoldevila)
+- Samuel Fernández (SamuFer)
+
 # App_Videojuego_Super-Mario-Frutas
 Videojuego web similar a Super Mario Bros
 
